@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 270" preserveAspectRatio="none" fill="none">
+<defs>
+ <linearGradient id="teal"><stop stop-color="#12d5ef" stop-opacity="0"/><stop offset=".26" stop-color="#12d5ef" stop-opacity=".5"/><stop offset=".54" stop-color="#8bfff1"/><stop offset=".74" stop-color="#38f1e0"/><stop offset="1" stop-color="#1ac6ef"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#acfff0"/><stop offset=".15" stop-color="#13fee4" stop-opacity=".7"/><stop offset=".54" stop-color="#04e4ec" stop-opacity=".18"/><stop offset="1" stop-color="#04e4ec" stop-opacity="0"/></radialGradient>
+</defs>
+<g stroke="url(#teal)" stroke-width=".9">
+<path opacity="0.15" d="M0 265 C344 208 583 275 850 178 C1070 98 1180 54 1320 67"/>
+<path opacity="0.17" d="M0 270.3 C344 195.9 583 283.1 850 179.4 C1070 95.9 1180 56.6 1320 71.8"/>
+<path opacity="0.58" d="M0 275.5 C344 183.8 583 291.2 850 180.8 C1070 93.8 1180 59.2 1320 76.6"/>
+<path opacity="0.21" d="M0 280.8 C344 171.7 583 299.3 850 182.3 C1070 91.7 1180 61.7 1320 81.4"/>
+<path opacity="0.22" d="M0 286.1 C344 159.6 583 307.4 850 183.7 C1070 89.6 1180 64.3 1320 86.2"/>
+<path opacity="0.23" d="M0 291.3 C344 147.5 583 315.5 850 185.1 C1070 87.5 1180 66.9 1320 90.9"/>
+<path opacity="0.24" d="M0 296.6 C344 135.4 583 323.6 850 186.5 C1070 85.4 1180 69.5 1320 95.7"/>
+<path opacity="0.25" d="M0 301.8 C344 123.3 583 331.7 850 187.9 C1070 83.3 1180 72.1 1320 100.5"/>
+<path opacity="0.25" d="M0 307.1 C344 111.2 583 339.8 850 189.4 C1070 81.2 1180 74.6 1320 105.3"/>
+<path opacity="0.58" d="M0 312.4 C344 99.1 583 347.9 850 190.8 C1070 79.1 1180 77.2 1320 110.1"/>
+<path opacity="0.24" d="M0 317.6 C344 86.9 583 356.1 850 192.2 C1070 76.9 1180 79.8 1320 114.9"/>
+<path opacity="0.23" d="M0 322.9 C344 74.8 583 364.2 850 193.6 C1070 74.8 1180 82.4 1320 119.7"/>
+<path opacity="0.22" d="M0 328.2 C344 62.7 583 372.3 850 195.1 C1070 72.7 1180 84.9 1320 124.5"/>
+<path opacity="0.2" d="M0 333.4 C344 50.6 583 380.4 850 196.5 C1070 70.6 1180 87.5 1320 129.3"/>
+<path opacity="0.18" d="M0 338.7 C344 38.5 583 388.5 850 197.9 C1070 68.5 1180 90.1 1320 134.1"/>
+<path opacity="0.16" d="M0 343.9 C344 26.4 583 396.6 850 199.3 C1070 66.4 1180 92.7 1320 138.8"/>
+<path opacity="0.58" d="M0 349.2 C344 14.3 583 404.7 850 200.7 C1070 64.3 1180 95.3 1320 143.6"/>
+<path opacity="0.12" d="M0 354.5 C344 2.2 583 412.8 850 202.2 C1070 62.2 1180 97.8 1320 148.4"/>
+<path opacity="0.11" d="M0 359.7 C344 -9.9 583 420.9 850 203.6 C1070 60.1 1180 100.4 1320 153.2"/>
+<path opacity="0.09" d="M0 365 C344 -22 583 429 850 205 C1070 58 1180 103 1320 158"/>
+</g>
+<g stroke="url(#teal)" stroke-width=".9">
+<path opacity="0.15" d="M0 297 C330 239 421 141 687 177 C944 212 1037 278 1320 36"/>
+<path opacity="0.17" d="M0 297 C330 243.9 421 138.3 687 179.1 C944 214.7 1037 273.9 1320 32.9"/>
+<path opacity="0.58" d="M0 297 C330 248.9 421 135.6 687 181.1 C944 217.4 1037 269.9 1320 29.9"/>
+<path opacity="0.21" d="M0 297 C330 253.8 421 132.9 687 183.2 C944 220.1 1037 265.8 1320 26.8"/>
+<path opacity="0.22" d="M0 297 C330 258.8 421 130.3 687 185.2 C944 222.7 1037 261.8 1320 23.8"/>
+<path opacity="0.23" d="M0 297 C330 263.7 421 127.6 687 187.3 C944 225.4 1037 257.7 1320 20.7"/>
+<path opacity="0.24" d="M0 297 C330 268.7 421 124.9 687 189.3 C944 228.1 1037 253.7 1320 17.7"/>
+<path opacity="0.25" d="M0 297 C330 273.6 421 122.2 687 191.4 C944 230.8 1037 249.6 1320 14.6"/>
+<path opacity="0.25" d="M0 297 C330 278.6 421 119.5 687 193.4 C944 233.5 1037 245.6 1320 11.6"/>
+<path opacity="0.58" d="M0 297 C330 283.5 421 116.8 687 195.5 C944 236.2 1037 241.5 1320 8.5"/>
+<path opacity="0.24" d="M0 297 C330 288.5 421 114.2 687 197.5 C944 238.8 1037 237.5 1320 5.5"/>
+<path opacity="0.23" d="M0 297 C330 293.4 421 111.5 687 199.6 C944 241.5 1037 233.4 1320 2.4"/>
+<path opacity="0.22" d="M0 297 C330 298.4 421 108.8 687 201.6 C944 244.2 1037 229.4 1320 -0.6"/>
+<path opacity="0.2" d="M0 297 C330 303.3 421 106.1 687 203.7 C944 246.9 1037 225.3 1320 -3.7"/>
+<path opacity="0.18" d="M0 297 C330 308.3 421 103.4 687 205.7 C944 249.6 1037 221.3 1320 -6.7"/>
+<path opacity="0.16" d="M0 297 C330 313.2 421 100.7 687 207.8 C944 252.3 1037 217.2 1320 -9.8"/>
+<path opacity="0.58" d="M0 297 C330 318.2 421 98.1 687 209.8 C944 254.9 1037 213.2 1320 -12.8"/>
+<path opacity="0.12" d="M0 297 C330 323.1 421 95.4 687 211.9 C944 257.6 1037 209.1 1320 -15.9"/>
+<path opacity="0.11" d="M0 297 C330 328.1 421 92.7 687 213.9 C944 260.3 1037 205.1 1320 -18.9"/>
+<path opacity="0.09" d="M0 297 C330 333 421 90 687 216 C944 263 1037 201 1320 -22"/>
+</g>
+<g transform="translate(412.7 234.7)"><circle r="13.8" fill="url(#glow)"/><circle r="2.3" fill="#cdfffa"/></g>
+<g transform="translate(518.5 238.3)"><circle r="18" fill="url(#glow)"/><circle r="3" fill="#cdfffa"/></g>
+<g transform="translate(590 260.6)"><circle r="10.2" fill="url(#glow)"/><circle r="1.7" fill="#cdfffa"/></g>
+<g transform="translate(715.6 259.7)"><circle r="19.2" fill="url(#glow)"/><circle r="3.2" fill="#cdfffa"/></g>
+<g transform="translate(786.4 203.4)"><circle r="9.6" fill="url(#glow)"/><circle r="1.6" fill="#cdfffa"/></g>
+<g transform="translate(986 129.1)"><circle r="17.4" fill="url(#glow)"/><circle r="2.9" fill="#cdfffa"/></g>
+<g transform="translate(1149.1 92.6)"><circle r="15.6" fill="url(#glow)"/><circle r="2.6" fill="#cdfffa"/></g>
+<g transform="translate(1254.5 122.4)"><circle r="18" fill="url(#glow)"/><circle r="3" fill="#cdfffa"/></g>
+<g transform="translate(442.6 193)"><circle r="10.8" fill="url(#glow)"/><circle r="1.8" fill="#cdfffa"/></g>
+<g transform="translate(640.9 174.6)"><circle r="12" fill="url(#glow)"/><circle r="2" fill="#cdfffa"/></g>
+<g transform="translate(911.8 221.1)"><circle r="10.8" fill="url(#glow)"/><circle r="1.8" fill="#cdfffa"/></g>
+<g transform="translate(1026.6 194.9)"><circle r="12.6" fill="url(#glow)"/><circle r="2.1" fill="#cdfffa"/></g>
+<g transform="translate(1131.6 163.2)"><circle r="9.6" fill="url(#glow)"/><circle r="1.6" fill="#cdfffa"/></g>
+<g transform="translate(1255.5 37.9)"><circle r="18" fill="url(#glow)"/><circle r="3" fill="#cdfffa"/></g>
+</svg>
